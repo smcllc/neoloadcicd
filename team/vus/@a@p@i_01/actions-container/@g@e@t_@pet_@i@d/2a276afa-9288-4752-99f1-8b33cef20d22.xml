@@ -1,0 +1,14 @@
+<http-action actionType="1" extractorInjectPathPolicy="2"
+    extractorPathPolicy="1" followRedirects="false"
+    generatedByClient="false" linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/v2/pet/12345" path="/v2/pet/findByStatus"
+    postType="1" serverUid="petstore.swagger.io"
+    slaProfileEnabled="false" uid="2a276afa-9288-4752-99f1-8b33cef20d22" useKeepAlive="true">
+    <requestContentFileDescription>team/vus/@a@p@i_01/%resources%/recorded-requests/req_fc87915e-dba0-4b71-b431-9d0e4f64c559.txt</requestContentFileDescription>
+    <parameter encodeName="true" encodeValue="true" name="status"
+        recordRawValue="" separator="=" value="available" valueMode="USE_VALUE"/>
+    <header name="Connection" value="keep-alive"/>
+    <responseHeaders/>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>

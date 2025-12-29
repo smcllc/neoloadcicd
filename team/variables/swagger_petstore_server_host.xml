@@ -1,0 +1,1 @@
+<variable-constant constantValue="petstore.swagger.io" name="swagger_petstore_server_host" order="1" policy="4" range="2" uid="ec09be29-b951-477a-867c-4ca8ae34f82e" whenOutOfValues="CYCLE_VALUES"/>

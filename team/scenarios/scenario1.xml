@@ -1,0 +1,179 @@
+<scenario postMonitoringTime="-1" preMonitoringTime="-1"
+    slaProfileEnabled="false" traceVariables="true" uid="scenario1" virtualUsersStates="true">
+    <!--****** POPULATION POLICY ******-->
+    <population-policy name="webusers">
+        <duration-policy-entry iterations="1" time="600" timeUnit="0" type="2"/>
+        <volume-policy-entry>
+            <rampup-volume-policy delayIncrement="1.0"
+                delayTypeIncrement="2" initialUserNumber="1"
+                iterationNumber="1" maxUserNumber="0" userIncrement="2"/>
+        </volume-policy-entry>
+        <start-stop-policy-entry start-delay="0" start-type="0"
+            stop-delay="60000" stop-type="0"/>
+        <runtime-policy continueOnError="true" thinktimePolicy="0"
+            thinktimeValue="5000" vuStartDelay="0" vuStartMode="0"/>
+        <!--****** POPULATION LG HOSTS ******-->
+        <lg-hosts>
+            <lg-host-entry>$zoneID=Default zone;$lgID=NEOLOADGEN:7100</lg-host-entry>
+        </lg-hosts>
+    </population-policy>
+    <dashboards defaultDashboardUid="Graph board"/>
+    <!--****** DASHBOARDS  ******-->
+    <charts-model-description name="Graph board">
+        <chart-description autoRange="true"
+            chart-description-type="chart-description-type"
+            domainMarkerVisible="true" granularityLevel="0"
+            historyState="XMIN" includeInReport="false"
+            rangeMarkerVisible="true" title="User Load and Error Rate" typeName="CLASSIC">
+            <monitor-curve-description color="20,106,203"
+                connectionName="NeoLoad" dashed="false"
+                monitorName="UserLoad" monitoredHostName="NeoLoad"
+                scale="1.0" selected="false"/>
+            <action-curve-description
+                actionUid="2ee035d5-0178-378f-8d0a-63218f082d2f"
+                color="200,0,0" dashed="false" populationName=""
+                scale="1.0" selected="false"
+                statisticName="result.errors" zoneName=""/>
+        </chart-description>
+        <chart-description autoRange="true"
+            chart-description-type="chart-description-type"
+            domainMarkerVisible="true" granularityLevel="0"
+            historyState="XMIN" includeInReport="false"
+            rangeMarkerVisible="true" title="Overall Throughput" typeName="CLASSIC">
+            <monitor-curve-description color="42,89,26"
+                connectionName="NeoLoad" dashed="false"
+                monitorName="throughput" monitoredHostName="NeoLoad"
+                scale="1.0" selected="false"/>
+        </chart-description>
+        <chart-description autoRange="true"
+            chart-description-type="chart-description-type"
+            domainMarkerVisible="true" granularityLevel="0"
+            historyState="XMIN" includeInReport="false"
+            rangeMarkerVisible="true" title="Load Generators CPU usage" typeName="CLASSIC">
+            <monitor-curve-description color="0,255,0"
+                connectionName="NeoLoad" dashed="false"
+                monitorName="lgcpu.NEOLOADGEN:7100"
+                monitoredHostName="LG NEOLOADGEN:7100" scale="1.0" selected="false"/>
+        </chart-description>
+        <chart-description autoRange="true"
+            chart-description-type="chart-description-type"
+            domainMarkerVisible="true" granularityLevel="0"
+            historyState="XMIN" includeInReport="false"
+            rangeMarkerVisible="true"
+            title="&lt;all transactions> - Average duration" typeName="CLASSIC">
+            <action-curve-description
+                actionUid="7ed8daca-007e-3d9e-b273-7a92d22bf638"
+                color="153,153,0" dashed="false" populationName=""
+                scale="1.0" selected="true"
+                statisticName="result.average.duration"
+                virtualUserUid="JPetStore" zoneName=""/>
+        </chart-description>
+        <chart-description autoRange="true"
+            chart-description-type="chart-description-type"
+            domainMarkerVisible="true" granularityLevel="0"
+            historyState="XMIN" includeInReport="false"
+            rangeMarkerVisible="true"
+            title="Enter_Store - Average duration" typeName="CLASSIC">
+            <action-curve-description
+                actionUid="3cf699ec-689b-470a-82fe-40292df52bcf"
+                color="153,153,0" dashed="false" populationName=""
+                scale="10.0" selected="false"
+                statisticName="result.average.duration"
+                virtualUserUid="JPetStore" zoneName=""/>
+            <action-curve-description
+                actionUid="0f82d470-e380-41fd-bf1a-343df8e616f1"
+                color="20,106,203" dashed="false" populationName=""
+                scale="10.0" selected="false"
+                statisticName="result.average.duration"
+                virtualUserUid="JPetStore" zoneName=""/>
+            <action-curve-description
+                actionUid="e1f0a37c-de8b-4c3b-8439-b38f2d965c97"
+                color="88,183,55" dashed="false" populationName=""
+                scale="10.0" selected="false"
+                statisticName="result.average.duration"
+                virtualUserUid="JPetStore" zoneName=""/>
+            <action-curve-description
+                actionUid="315688de-96c9-4308-a593-61f52b0cd4be"
+                color="200,0,0" dashed="false" populationName=""
+                scale="10.0" selected="false"
+                statisticName="result.average.duration"
+                virtualUserUid="JPetStore" zoneName=""/>
+            <action-curve-description
+                actionUid="a8c46e90-8fca-4224-b888-773e8c1d83e0"
+                color="191,0,189" dashed="false" populationName=""
+                scale="10.0" selected="false"
+                statisticName="result.average.duration"
+                virtualUserUid="JPetStore" zoneName=""/>
+            <action-curve-description
+                actionUid="9a7d5531-9daf-4fea-9570-3e751872bccc"
+                color="20,210,210" dashed="false" populationName=""
+                scale="10.0" selected="false"
+                statisticName="result.average.duration"
+                virtualUserUid="JPetStore" zoneName=""/>
+            <action-curve-description
+                actionUid="ac9231df-e0a2-426a-846c-8959c50aefab"
+                color="223,143,143" dashed="false" populationName=""
+                scale="10.0" selected="false"
+                statisticName="result.average.duration"
+                virtualUserUid="JPetStore" zoneName=""/>
+            <action-curve-description
+                actionUid="46398ec6-e9e0-4e7a-9f3a-4cf34cee5ede"
+                color="236,153,22" dashed="false" populationName=""
+                scale="10.0" selected="false"
+                statisticName="result.average.duration"
+                virtualUserUid="JPetStore" zoneName=""/>
+            <action-curve-description
+                actionUid="a5d9f497-a33e-4dc6-a651-696f95792c83"
+                color="128,128,128" dashed="false" populationName=""
+                scale="10.0" selected="false"
+                statisticName="result.average.duration"
+                virtualUserUid="JPetStore" zoneName=""/>
+            <action-curve-description
+                actionUid="5493b68d-f8d0-4373-8be4-7451b141d61d"
+                color="244,239,0" dashed="false" populationName=""
+                scale="10.0" selected="false"
+                statisticName="result.average.duration"
+                virtualUserUid="JPetStore" zoneName=""/>
+            <action-curve-description
+                actionUid="3032e057-e1ac-4592-b599-c6477ab52f14"
+                color="15,79,152" dashed="false" populationName=""
+                scale="10.0" selected="true"
+                statisticName="result.average.duration"
+                virtualUserUid="JPetStore" zoneName=""/>
+        </chart-description>
+        <empty-chart-description/>
+    </charts-model-description>
+    <!--****** END DASHBOARDS  ******-->
+    <!--****** START DATA FILTERS  ******-->
+    <!--****** END DATA FILTERS  ******-->
+    <!--****** START RENDEZ-VOUS POLICIES  ******-->
+    <!--****** END RENDEZ-VOUS POLICIES  ******-->
+    <!--****** START DEBUG POLICY ******-->
+    <debug-policy mode="0"/>
+    <!--****** END DEBUG POLICY ******-->
+    <!--****** START VU STATES ******-->
+    <!--****** END VU STATES ******-->
+    <!--****** START EXCLUSION FILTER ******-->
+    <request-path-exclusion-filter isEnabled="false">
+        <regexps>
+            <regexp>.*\.jpg</regexp>
+            <regexp>.*\.jpeg</regexp>
+            <regexp>.*\.gif</regexp>
+            <regexp>.*\.png</regexp>
+            <regexp>.*\.bmp</regexp>
+            <regexp>.*\.css</regexp>
+            <regexp>.*\.js</regexp>
+            <regexp>.*\.swf</regexp>
+            <regexp>.*\.ico</regexp>
+            <regexp>.*\.jar</regexp>
+            <regexp>.*\.class</regexp>
+            <regexp>.*\.properties</regexp>
+        </regexps>
+    </request-path-exclusion-filter>
+    <!--****** END  EXCLUSION FILTER ******-->
+    <!--****** START DYNATRACE MONITORING ******-->
+    <dynatrace-monitoring/>
+    <!--****** END  DYNATRACE MONITORING ******-->
+    <!--****** START TRACE VARIABLES ******-->
+    <!--****** END TRACE VARIABLES ******-->
+</scenario>

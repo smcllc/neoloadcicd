@@ -1,0 +1,21 @@
+<browser-action actionType="BrowserCaptureWebVitals" isHit="false"
+    name="Capture Web Vitals" uid="1eda50bf-5ad0-46a2-bf27-2d3c8ebc5014">
+    <description>Captures Core Web Vitals metrics during Virtual User navigation. This helps detect performance issues that affect the user experience.
+
+NeoLoad collects the following metrics for each defined URL:
+
+- Largest Contentful Paint (LCP)
+- Interaction to Next Paint (INP)
+- Cumulative Layout Shift (CLS)
+
+If you don't define a URL, NeoLoad aggregates metrics across all visited pages.
+
+To collect all metrics, place this action before the first Navigate action. The Virtual User needs to stay a minimum amount of time and perform at least one interaction to ensure Web Vitals were collected for a given page.
+Possible parameters are:&#xd;
+- url (optional): A url (excluding query parameters) to group Web Vitals metrics data under.</description>
+    <custom-action-parameter name="url" type="TEXT" value="https://petstore.octoperf.com/"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://petstore.octoperf.com/actions/Catalog.action"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://petstore.octoperf.com/actions/Account.action;jsessionid=28DAF25F906789608F2CA0EC4AF787D9"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://petstore.octoperf.com/actions/Cart.action"/>
+    <custom-action-parameter name="url" type="TEXT" value="https://petstore.octoperf.com/actions/Order.action"/>
+</browser-action>

@@ -1,0 +1,27 @@
+<try-action catch-assertions="false" catch-errors="true" name="try" uid="6efa7bd2-ecee-492e-af57-81ae34f39d41">
+    <try-container element-number="1" execution-type="0" pacingEnd="0"
+        pacingMode="MODE_NO_PACING" pacingStart="0" pacingValue="0"
+        slaProfileEnabled="false" weightsEnabled="false">
+        <description>Elements executed until an error or assertion occurs.</description>
+        <weighted-embedded-action uid="9ea67eea-511e-445c-8fa6-30fe35786224"/>
+        <weighted-embedded-action uid="04ba5396-be02-45e3-8ba0-7d5520bc5d6d"/>
+        <weighted-embedded-action uid="1eda50bf-5ad0-46a2-bf27-2d3c8ebc5014"/>
+        <weighted-embedded-action uid="8a900768-377d-49fa-b0c8-d1491e7efbec"/>
+        <weighted-embedded-action uid="8277b7fe-fb46-4585-a607-3a7f65dfd635"/>
+        <weighted-embedded-action uid="1db8eac2-e311-418f-a548-2f9e6ff7a403"/>
+        <weighted-embedded-action uid="096e2887-7e9a-41b5-ae98-7c2d9278f04e"/>
+        <weighted-embedded-action uid="13246f9c-35f5-4cf8-912b-c23ea155fce6"/>
+        <weighted-embedded-action uid="d909f5ed-a707-4a23-a1af-61631a9f888c"/>
+        <weighted-embedded-action uid="eb762710-7201-4200-910c-781243a947ee"/>
+        <weighted-embedded-action uid="d7499b93-052e-43ce-869e-e211075189cc"/>
+        <weighted-embedded-action uid="0175e61c-2fa1-4d80-aa94-9e34e820cc5e"/>
+        <weighted-embedded-action uid="5fbf449d-3883-480e-af7b-7d3ec004e846"/>
+        <weighted-embedded-action uid="e187ab35-0fb3-41a8-8a2b-2cadef6bc608"/>
+        <weighted-embedded-action uid="3cc0eabd-36ea-484b-9b49-a0834f044d34"/>
+    </try-container>
+    <catch-container element-number="1" execution-type="0" pacingEnd="0"
+        pacingMode="MODE_NO_PACING" pacingStart="0" pacingValue="0"
+        slaProfileEnabled="false" weightsEnabled="false">
+        <description>Elements executed when an error or assertion occurs in the Try container.</description>
+    </catch-container>
+</try-action>

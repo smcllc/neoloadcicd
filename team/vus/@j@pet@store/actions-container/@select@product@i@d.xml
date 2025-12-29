@@ -1,0 +1,6 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="SelectProductID" pacingEnd="0" pacingMode="MODE_NO_PACING"
+    pacingStart="0" pacingValue="0" slaProfileEnabled="false"
+    uid="a8c46e90-8fca-4224-b888-773e8c1d83e0" weightsEnabled="false">
+    <weighted-embedded-action uid="847fc41e-7e55-4dd1-b7bb-8ff7c9d22dd4"/>
+</basic-logical-action-container>

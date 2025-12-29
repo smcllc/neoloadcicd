@@ -1,0 +1,9 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="4" pacingEnd="0" pacingMode="MODE_NO_PACING" pacingStart="0"
+    pacingValue="0" slaProfileEnabled="false"
+    uid="d909f5ed-a707-4a23-a1af-61631a9f888c" weightsEnabled="false">
+    <weighted-embedded-action uid="0672df15-54e8-4aca-a665-4075df69b71e"/>
+    <weighted-embedded-action uid="399b9ff9-ab36-4e25-9bdd-14bf755f143d"/>
+    <weighted-embedded-action uid="f69d2cd0-2e3f-4ed8-9ebb-1cf0a7530da9"/>
+    <weighted-embedded-action uid="adc30440-6db1-494e-bcf3-3e6632d5b9c1"/>
+</basic-logical-action-container>

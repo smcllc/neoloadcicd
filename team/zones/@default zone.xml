@@ -1,0 +1,5 @@
+<zone dnsOverrideEnabled="false" proxyType="COMMON"
+    proxyTypeLg="NO_PROXY" uid="Default zone">
+    <embedded-action>c75dfc04-a0da-47cc-b68a-d3957254ebe8</embedded-action>
+    <embedded-action>eb426693-d02b-4727-8f24-33c98631b5cb</embedded-action>
+</zone>

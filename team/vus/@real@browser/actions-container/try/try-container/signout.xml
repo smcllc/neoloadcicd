@@ -1,0 +1,10 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="signout" pacingEnd="0" pacingMode="MODE_NO_PACING"
+    pacingStart="0" pacingValue="0" slaProfileEnabled="false"
+    uid="3cc0eabd-36ea-484b-9b49-a0834f044d34" weightsEnabled="false">
+    <weighted-embedded-action uid="220f7fe0-b877-4ff5-9c78-4c3df73334c8"/>
+    <weighted-embedded-action uid="4b431c47-c47e-4aa3-a03c-2ded4b01c9e0"/>
+    <weighted-embedded-action uid="9cf8e2fb-87a1-43be-9b71-c8f9c3763309"/>
+    <weighted-embedded-action uid="f6440728-02af-4b4d-936d-32042eb503ce"/>
+    <weighted-embedded-action uid="e152c810-ccbc-4af5-95f1-279ad9016689"/>
+</basic-logical-action-container>

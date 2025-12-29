@@ -1,0 +1,36 @@
+<virtual-user errorPolicy="DO_NOTHING"
+    failedAssertionPolicy="DO_NOTHING" slaProfileEnabled="false"
+    type="LEGACY" uid="JPetStore">
+    <init-container element-number="1" execution-type="0" pacingEnd="0"
+        pacingMode="MODE_NO_PACING" pacingStart="0" pacingValue="0"
+        slaProfileEnabled="false" weightsEnabled="false">
+        <description>Elements executed once when the Virtual User starts.</description>
+    </init-container>
+    <actions-container clearUserIterationDataMode="AUTO"
+        element-number="1" execution-type="0" pacingEnd="0"
+        pacingMode="MODE_NO_PACING" pacingStart="0" pacingValue="0"
+        slaProfileEnabled="false" weightsEnabled="false">
+        <description>Elements repeated until the Virtual User stops.</description>
+        <weighted-embedded-action uid="3cf699ec-689b-470a-82fe-40292df52bcf"/>
+        <weighted-embedded-action uid="0f82d470-e380-41fd-bf1a-343df8e616f1"/>
+        <weighted-embedded-action uid="e1f0a37c-de8b-4c3b-8439-b38f2d965c97"/>
+        <weighted-embedded-action uid="315688de-96c9-4308-a593-61f52b0cd4be"/>
+        <weighted-embedded-action uid="a8c46e90-8fca-4224-b888-773e8c1d83e0"/>
+        <weighted-embedded-action uid="9a7d5531-9daf-4fea-9570-3e751872bccc"/>
+        <weighted-embedded-action uid="ac9231df-e0a2-426a-846c-8959c50aefab"/>
+        <weighted-embedded-action uid="46398ec6-e9e0-4e7a-9f3a-4cf34cee5ede"/>
+        <weighted-embedded-action uid="a5d9f497-a33e-4dc6-a651-696f95792c83"/>
+        <weighted-embedded-action uid="5493b68d-f8d0-4373-8be4-7451b141d61d"/>
+        <weighted-embedded-action uid="3032e057-e1ac-4592-b599-c6477ab52f14"/>
+        <weighted-embedded-action uid="3a9f6de8-2458-4f0c-a644-563068a2bf02"/>
+    </actions-container>
+    <end-container element-number="1" execution-type="0" pacingEnd="0"
+        pacingMode="MODE_NO_PACING" pacingStart="0" pacingValue="0"
+        slaProfileEnabled="false" weightsEnabled="false">
+        <description>Elements executed before the Virtual User stops.</description>
+    </end-container>
+    <extraJsonData><![CDATA[{}]]></extraJsonData>
+    <thinktime-policy thinkTimeMode="MODE_SIMPLE_THINK_TIME"
+        thinktimeFactorValue="100" thinktimePolicy="0"
+        thinktimeRangeValue="0" thinktimeValue="5000"/>
+</virtual-user>

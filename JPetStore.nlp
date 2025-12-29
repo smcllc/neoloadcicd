@@ -1,0 +1,16 @@
+# Project description file
+
+project.name=JPetStore
+project.version=8.10
+project.original.version=8.10
+product.name=NeoLoad
+product.original.name=NeoLoad
+ssh.trustUnknownHosts.MONITORS=false
+monitor.tls.insecure=false
+product.original.version=2025.3.0
+project.is-open-test-settings-after-upload=false
+project.id=d9f25738-4d9f-46d7-99b9-ca6b571be2db
+project.config.path=config.zip
+project.config.storage=ZIP
+team.server.enabled=true
+team.server.project=/smcllc/neoloadcicd.git

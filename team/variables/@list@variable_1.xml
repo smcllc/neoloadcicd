@@ -1,0 +1,5 @@
+<variable-list name="ListVariable_1" offset="1" order="3" policy="5" range="1" uid="261b35ba-a0de-46e9-8b93-dc175fce2189" whenOutOfValues="CYCLE_VALUES">
+<column name="password" number="1"/>
+<column name="username" number="0"/>
+<values><![CDATA[rO0ABXVyABRbW0xqYXZhLmxhbmcuU3RyaW5nOzJNCa2EMuRXAgAAeHAAAAABdXIAE1tMamF2YS5sYW5nLlN0cmluZzut0lbn6R17RwIAAHhwAAAAAnQABGoyZWV0AARqMmVl]]></values>
+</variable-list>
